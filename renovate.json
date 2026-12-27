@@ -4,6 +4,8 @@
     "config:recommended",
     ":disableRateLimiting"
   ],
+  "reviewers": ["Wikid82"],
+  "assignees": ["Wikid82"],
   "dependencyDashboardApproval": false,
   "automerge": false
 }
