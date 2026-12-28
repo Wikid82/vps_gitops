@@ -1,5 +1,9 @@
 {
     "docker.host": "unix:///run/user/1001/docker.sock",
     "python-envs.defaultEnvManager": "ms-python.python:system",
-    "python-envs.pythonProjects": []
+    "python-envs.pythonProjects": [],
+    "yaml.schemas": {
+        "./schemas/homepage-bookmarks.schema.json": "**/bookmarks.yaml",
+        "./schemas/homepage-services.schema.json": "**/services.yaml"
+    }
 }
