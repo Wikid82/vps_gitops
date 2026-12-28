@@ -1,0 +1,117 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Homepage Services",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "description": "Service group",
+    "minProperties": 1,
+    "maxProperties": 1,
+    "additionalProperties": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "description": "Service entry",
+        "minProperties": 1,
+        "maxProperties": 1,
+        "additionalProperties": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "href": {
+              "type": "string",
+              "format": "uri",
+              "description": "Link opened when clicking the service"
+            },
+            "icon": {
+              "type": "string",
+              "description": "Icon name or image URL"
+            },
+            "description": {
+              "type": "string",
+              "description": "Short subtitle under the service name"
+            },
+            "siteMonitor": {
+              "type": "string",
+              "format": "uri",
+              "description": "URL checked for HTTP status"
+            },
+            "ping": {
+              "type": "string",
+              "description": "Hostname or IP to ping"
+            },
+            "statusStyle": {
+              "type": "string",
+              "enum": ["dot", "basic"]
+            },
+            "server": {
+              "type": "string",
+              "description": "Docker server name from docker.yaml"
+            },
+            "container": {
+              "type": "string",
+              "description": "Docker container name for status/stats"
+            },
+            "showStats": {
+              "type": "boolean"
+            },
+            "target": {
+              "type": "string",
+              "enum": ["_blank", "_self", "_top"]
+            },
+            "id": {
+              "type": "string"
+            },
+            "widget": {
+              "$ref": "#/definitions/widget"
+            },
+            "widgets": {
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/widget"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "widget": {
+      "type": "object",
+      "required": ["type"],
+      "additionalProperties": true,
+      "properties": {
+        "type": {
+          "type": "string",
+          "description": "Homepage service widget type (e.g., plex, radarr, sonarr, tautulli)"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "key": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "password": {
+          "type": "string"
+        },
+        "version": {
+          "type": "integer"
+        },
+        "enableQueue": {
+          "type": "boolean"
+        },
+        "fields": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
