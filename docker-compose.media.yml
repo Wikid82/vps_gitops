@@ -4,6 +4,8 @@ services:
 
   prowlarr:
     image: lscr.io/linuxserver/prowlarr:develop@sha256:cd3767f6cae661fe37afca3d9b803b72a1eecd202dcd7186f4c0069fb578266a
+    labels:
+      dockhand.update: "false"
     container_name: prowlarr
     networks:
       - vps
@@ -26,6 +28,8 @@ services:
 
   seerr:
     image: ghcr.io/seerr-team/seerr:latest@sha256:aadee014b40e28cf9aa4928bc9d1183a6eb08f8c44d543cddc9efdcb16549be2
+    labels:
+      dockhand.update: "false"
     container_name: seerr
     init: true
     networks:
@@ -49,6 +53,8 @@ services:
 
   profilarr:
     image: ghcr.io/dictionarry-hub/profilarr:latest@sha256:352e42dec74ecfd68d13bb198fbc6d9346e3a8c55003026e1814e59319a2176d
+    labels:
+      dockhand.update: "false"
     container_name: profilarr
     userns_mode: "host"
     networks:
@@ -88,6 +94,8 @@ services:
 
   tautulli:
     image: ghcr.io/tautulli/tautulli:latest@sha256:71a5a49191817b7704029d1ffe3daac1195c556c989dc2c6e62373d88a80c10e
+    labels:
+      dockhand.update: "false"
     container_name: tautulli
     networks:
       - vps
@@ -112,6 +120,8 @@ services:
   wizarr:
     container_name: wizarr
     image: ghcr.io/wizarrrr/wizarr:latest@sha256:078d754c15b2f0ea64c0930884e7c183da81df7a104d84e2d9029902805dacef
+    labels:
+      dockhand.update: "false"
     networks:
       - vps
     ports:
@@ -136,6 +146,8 @@ services:
 
   fileflows-forge:
       image: revenz/fileflows-forge:latest@sha256:6fe4499088764b7764f27dad17c62fff894413123340ba2092c000f06a59f6dd
+      labels:
+        dockhand.update: "false"
       container_name: fileflows-forge
       restart: unless-stopped
       mem_limit: 2g

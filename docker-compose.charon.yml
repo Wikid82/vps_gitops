@@ -5,6 +5,8 @@ services:
 
   charon:
     image: styxworks/charon:dev
+    labels:
+      dockhand.update: "false"
     container_name: charon-dev
     # To run the container as a non-root host-mapped user, set PUID/PGID in /home/jeremy/docker/.env
     # and (optionally) uncomment the following `user:` line after you have migrated the volume ownership.
@@ -77,6 +79,8 @@ services:
 
   orthrus:
     image: styxworks/orthrus:dev
+    labels:
+      dockhand.update: "false"
     restart: unless-stopped
     container_name: orthrus-dev
     environment:
