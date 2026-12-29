@@ -135,7 +135,7 @@ services:
 
 
   fileflows-forge:
-      image: revenz/fileflows-forge:latest@sha256:eeb5e7c0f5671ec062b3965dd286a866c4203e6c1d268cdcadf81f92291310a9
+      image: revenz/fileflows-forge:latest@sha256:6fe4499088764b7764f27dad17c62fff894413123340ba2092c000f06a59f6dd
       container_name: fileflows-forge
       restart: unless-stopped
       mem_limit: 2g
