@@ -8,5 +8,7 @@
   "assignees": ["Wikid82"],
   "dependencyDashboardApproval": false,
   "prCreation": "immediate",
+  "semanticCommitType": "fix",
+  "semanticCommitScope": "deps",
   "automerge": false
 }
