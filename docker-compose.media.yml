@@ -176,7 +176,7 @@ services:
 
 
   fileflows-forge:
-      image: revenz/fileflows-forge:latest@sha256:6fe4499088764b7764f27dad17c62fff894413123340ba2092c000f06a59f6dd
+      image: revenz/fileflows-forge:latest@sha256:8d77fcb26afc32dec9b71c9e4d8be28fa2549a43e64628e14add2e26b8c144d8
       labels:
         dockhand.update: "false"
       container_name: fileflows-forge
