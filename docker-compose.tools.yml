@@ -119,6 +119,7 @@ services:
           # Optional: Enable authentication (generate hash with: docker run --rm anoniemerd/prunemate python prunemate.py --gen-hash "Swore5-Unfreeze9-Colt6-Drinking6-Chain2"
           - PRUNEMATE_AUTH_USER=${PRUNEMATE_AUTH_USER}
           - PRUNEMATE_AUTH_PASSWORD_HASH=${PRUNEMATE_AUTH_PASSWORD_HASH}
+          - DOCKER_HOST=tcp://charon:3002
         restart: unless-stopped
         deploy:
           resources:
