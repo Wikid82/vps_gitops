@@ -60,12 +60,12 @@ services:
       HOMEPAGE_EXTERNAL_URL: https://homepage.hatfieldhosted.com
       HOMEPAGE_MCP_ENABLED: "true"
       HOMEPAGE_MCP_TOKEN: ${HOMEPAGE_MCP_TOKEN}
-      HOMEPAGE_MCP_ALLOW_WRITE: "true"
+#      HOMEPAGE_MCP_ALLOW_WRITE: "true"
     ports:
       - 3000:3000
     volumes:
       - /home/jeremy/docker/homepage/config:/app/config
-      - ${DOCKER_SOCK}:/var/run/docker.sock:ro # optional, for docker integrations
+#      - ${DOCKER_SOCK}:/var/run/docker.sock:ro # optional, for docker integrations
     restart: unless-stopped
     deploy:
       resources:
@@ -110,7 +110,7 @@ services:
         ports:
           - "7676:8080"
         volumes:
-          - ${DOCKER_SOCK}:/var/run/docker.sock
+#          - ${DOCKER_SOCK}:/var/run/docker.sock
           - /home/jeremy/docker/prunemate/logs:/var/log
           - /home/jeremy/docker/prunemate/config:/config
         environment:
