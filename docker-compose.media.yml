@@ -119,7 +119,7 @@ services:
 
   wizarr:
     container_name: wizarr
-    image: ghcr.io/wizarrrr/wizarr:latest@sha256:078d754c15b2f0ea64c0930884e7c183da81df7a104d84e2d9029902805dacef
+    image: ghcr.io/wizarrrr/wizarr:latest@sha256:05279ea2f9877a57a42f4f2919b5ececa6073d93ad0daa1c9d613fbc722faf9f
     labels:
       dockhand.update: "false"
     networks:
